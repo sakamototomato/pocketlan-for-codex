@@ -160,9 +160,9 @@ secure.listen(443, host, () => server.listen(port, host, async () => {
   function updateAddress() {
     if (service.getHostname().replace(/\.$/, '').toLowerCase() !== address)
       startupFailed(new Error('This name is already in use on your network. Change CODEX_LAN_NAME and restart the service.'))
-    console.log('Service started. On a phone connected to the same local network, open https://' + address)
+    console.log('Service started. On any device on the same local network, open https://' + address)
     console.log('Sign in with the password you just set. Keep this window open while using the service.')
-    console.log('For first-time setup, install this certificate on your phone:', join(dataDir, rpID, 'codex-lan-ca.cer'))
+    console.log('For first-time setup, install this certificate on the device you use to connect:', join(dataDir, rpID, 'codex-lan-ca.cer'))
     console.log('Certificate download: http://' + address + '/codex-lan-ca.cer')
     console.log('Verify this SHA-256 fingerprint before installing the certificate:', tls.fingerprint)
   }

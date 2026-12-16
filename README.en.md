@@ -2,19 +2,19 @@
 
 [简体中文](README.md) · **English** · [日本語](README.ja.md)
 
-Use Codex on your Windows PC from a browser on your Android phone. If you step away while Codex is working, you can read its output, send a message or screenshot, and approve a pending action from your phone. Codex runs on the PC, where your project files stay.
+Access Codex sessions on your Windows PC from any device with a browser on the same local network. Use a phone, tablet, or another computer to read task output, send messages and screenshots, or approve pending actions. Codex and your project files stay on the Windows PC.
 
 ## What you need
 
-- An Android phone with a browser, on the same local network as the PC. A PC connected by Ethernet and a phone on the same router's Wi-Fi work together.
-- A 64-bit Windows 10 or 11 PC (x64 or ARM64) with Node.js 20 or later and the Codex CLI. Sign in to Codex on the PC and open the session you want to use on your phone.
+- A device with a modern browser that can reach the Windows PC over the same local network, using Wi-Fi or Ethernet.
+- A 64-bit Windows 10 or 11 PC (x64 or ARM64) with Node.js 20 or later and the Codex CLI. Sign in to Codex on the PC and open the session you want to access.
 
-## Connect your phone
+## Connect from another device
 
 1. Extract the entire [`pocketlan-for-codex-windows-online.zip`](https://github.com/sakamototomato/pocketlan-for-codex/releases/latest/download/pocketlan-for-codex-windows-online.zip) archive on the PC and double-click `start.cmd`. The launcher exits if it cannot find Codex. It checks for an installed or cached copy of Node.js first. If needed, it downloads the matching runtime from the official Node.js site and verifies its checksum. The ZIP includes the web interface and service dependencies.
 2. Set a password for this run and press Enter. Typing is hidden. Any nonempty password works, including a single digit. Wait for `Service started` and the HTTPS address. Keep the window open while using the service.
-3. On first use, transfer the public certificate `codex-lan-ca.cer` from the PC to the phone, or download it from the HTTP address shown in the window. Compare its SHA-256 fingerprint with the one on the **PC** before installing it. On Android, search Settings for “CA certificate” and install the file. On iPhone, install the profile and enable trust under Settings → General → About → Certificate Trust Settings.
-4. Open the HTTPS address shown on the PC (usually `https://codex.local`) in your phone's browser. Enter the same password and select your Codex session.
+3. On first use, transfer the public certificate `codex-lan-ca.cer` from the PC to the device you want to use, or download it from the HTTP address shown in the window. Compare its SHA-256 fingerprint with the one on the **PC** before installing it. On Android, search Settings for “CA certificate” and install the file. On iPhone, install the profile and enable trust under Settings → General → About → Certificate Trust Settings.
+4. Open the HTTPS address shown on the PC (usually `https://codex.local`) in that device's browser. Enter the same password and select your Codex session.
 
 The startup window uses English. The web interface follows your browser language and lets you switch between English, Japanese, and Simplified Chinese.
 

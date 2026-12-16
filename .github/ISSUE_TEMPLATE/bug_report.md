@@ -14,4 +14,4 @@ labels: bug
 
 - PocketLAN release
 - Windows, Node.js and Codex CLI versions
-- Phone, Android version and browser
+- Client device, operating system and browser
