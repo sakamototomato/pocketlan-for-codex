@@ -1,0 +1,12 @@
+node_modules/
+dist/
+release/
+*.lnk
+.env
+.env.*
+password.json
+password-*.tmp
+*-passkeys.json*
+*.key
+*.pem
+*.cer
